@@ -6,13 +6,13 @@ This project demonstrates an end-to-end Retail Sales Data Engineering workflow u
 The objective is to process retail sales data, clean and transform multiple datasets, generate business-level aggregated results, and build an interactive Power BI dashboard.
 
 ## Technologies Used
- Microsoft Azure – Cloud platform
- Azure Storage – Data storage
- Azure Databricks – Data processing environment
- PySpark – Data cleaning, transformation, and aggregation
- Delta Lake – Storage of Gold datasets
- Power BI – Data visualization and reporting
- GitHub – Project version control
+Microsoft Azure – Cloud platform
+Azure Storage – Data storage
+Azure Databricks – Data processing environment
+PySpark – Data cleaning, transformation, and aggregation
+Delta Lake – Storage of Gold datasets
+Power BI – Data visualization and reporting
+GitHub – Project version control
 
 ## Dataset Description
 The project uses four retail datasets:
@@ -63,7 +63,7 @@ Based on the processed sample dataset:
 
 ## Project Structure
 
-
+```text
 Retail_Sales_Project/
 │
 ├── notebooks/
@@ -73,10 +73,12 @@ Retail_Sales_Project/
 │   └── Retail_Sales_Project.pbix
 │
 └── README.md
-
+```
 
 ## Project Outcome
 Successfully developed a retail sales data pipeline using PySpark and created a Power BI dashboard to transform raw retail data into meaningful business insights.
+
+---
 
 ## Power BI Dashboard Preview
 
