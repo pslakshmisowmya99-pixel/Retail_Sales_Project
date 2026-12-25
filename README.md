@@ -63,7 +63,7 @@ Based on the processed sample dataset:
 
 ## Project Structure
 
-```text
+
 Retail_Sales_Project/
 │
 ├── notebooks/
@@ -73,11 +73,13 @@ Retail_Sales_Project/
 │   └── Retail_Sales_Project.pbix
 │
 └── README.md
-```
+
 
 ## Project Outcome
 Successfully developed a retail sales data pipeline using PySpark and created a Power BI dashboard to transform raw retail data into meaningful business insights.
 
----
+## Power BI Dashboard Preview
+
+![Retail Sales Dashboard](screenshots/Retail_Sales_dashboard.png)
 
 **Author:** Sri Lakshmi Sowmya Pasupuleti
